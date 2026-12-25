@@ -1,6 +1,6 @@
 Hello :wave: I'm **Hobbs**; Mercenary Janitor and Network Cowboy for hire at [ascia.tech](https://ascia.tech).
 
-I like to break stuff, solve interesting problems, and teach.  I hack on a wide array of things.  I'm especially interested in infosec, devoops, FLOSS, and decentralized systems/communities.  All of the standard links are in my profile sidebar.
+I clean up, build, and break things across a wide array of disciplines.  I'm especially interested in networks, devoops, FLOSS, and decentralized systems/communities.  All of the standard links are in my profile sidebar.
 
 
 Historical git forge accounts associated with me: [Corelight](https://github.com/corelight-chris), [Open Architects](https://github.com/oa-hobbs)
