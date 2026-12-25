@@ -6,9 +6,9 @@ I clean up, build, and break things across a wide array of disciplines.  I'm esp
 Historical git forge accounts associated with me: [Corelight](https://github.com/corelight-chris), [Open Architects](https://github.com/oa-hobbs)
 
 **My last three blog posts:**
+- [2026 Closing Thoughts](https://ascia.tech/blog/2026-closing-thoughts/)
 - [Anatomy of an OT Attack](https://ascia.tech/blog/anatomy-of-an-ot-attack/)
 - [On Vivaldi](https://ascia.tech/blog/on-vivaldi/)
-- [Rootless Containers with Podman](https://ascia.tech/blog/rootless-containers-with-podman/)
       
 **Some neato gists:**
 - [Porta Pro EasyEffects](https://gist.github.com/cmhobbs/28f7a858017c1b00f290de582c206bd4)
